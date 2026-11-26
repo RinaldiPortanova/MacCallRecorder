@@ -1,0 +1,21 @@
+.DS_Store
+**/.DS_Store
+_archive/
+*.pdf
+
+# build output
+.build/
+build/
+*.app
+
+# recordings and test audio are binaries, never committed
+*.caf
+*.m4a
+*.wav
+*.mp3
+test-report.txt
+
+.claude/settings.local.json
+
+# personal working notes: kept on this Mac only, never published
+session-log.md

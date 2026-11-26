@@ -1,0 +1,2 @@
+NSMicrophoneUsageDescription = "MacCallRecorder records your voice from the microphone.";
+NSAudioCaptureUsageDescription = "MacCallRecorder records the audio your Mac plays (calls, videos, apps) together with the microphone.";
